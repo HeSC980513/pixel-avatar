@@ -6,3 +6,5 @@ shapes_preview.png
 __pycache__/
 *.pyc
 .idea/
+.DS_Store
+.netlify/
