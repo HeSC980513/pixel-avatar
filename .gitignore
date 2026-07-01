@@ -1,0 +1,8 @@
+avatar_alice.png
+avatar_bob.png
+avatar_charlie.png
+shapes_preview.png
+.venv/
+__pycache__/
+*.pyc
+.idea/
